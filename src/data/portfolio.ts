@@ -68,33 +68,18 @@ export const projects = [
 
 export const experience = [
   {
-    period: "2024 – Present",
-    role: "Senior Cloud DevOps Engineer / SRE",
-    organization: "Enterprise Cloud Platforms",
+    period: "2018 – Present",
+    role: "Lead Cloud DevOps Engineer / SRE",
     description:
       "Supporting cloud infrastructure, Kubernetes workloads, CI/CD automation, observability, incident management and production reliability.",
     highlights: [
-      "Automated infrastructure and deployment workflows",
-      "Supported L2/L3 incidents, war rooms and root-cause analysis",
-      "Improved monitoring, alerting and operational documentation",
+      "Led end-to-end architecture and implementation of multi-region active-active systems for mission-critical identity applications, incorporating Amazon RDS replication with write-forwarding, automated failover, intelligent traffic routing, and continuous resilience testing to meet enterprise HA and DR requirements.",
+      "Transformed incident management practices across enterprise clients, reducing RPO by 55% and MTTR by 40% throughstructured incident command, automated detection pipelines, and runbook-driven response.",
     ],
   },
   {
-    period: "2022 – 2024",
-    role: "Cloud Platform Engineer",
-    organization: "Cloud & Data Engineering Programs",
-    description:
-      "Engineered cloud platform services using infrastructure automation, CI/CD and production support practices.",
-    highlights: [
-      "Built repeatable cloud deployment processes",
-      "Supported secure data-platform operations",
-      "Improved release quality and environment consistency",
-    ],
-  },
-  {
-    period: "2019 – 2021",
-    role: "AWS Engineer",
-    organization: "E-commerce Technology",
+    period: "2017 – 2018",
+    role: "AWS Cloud DevOps Engineer",
     description:
       "Developed and operated AWS services with automation, monitoring and production support.",
     highlights: [
