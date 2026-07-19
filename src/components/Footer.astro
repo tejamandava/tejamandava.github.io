@@ -1,0 +1,15 @@
+---
+import { profile } from "../data/portfolio";
+---
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="current-year"></span> {profile.shortName}</p>
+    <p>Built with Astro and deployed through GitHub Pages.</p>
+  </div>
+</footer>
+
+<script>
+  const year = document.querySelector<HTMLElement>("#current-year");
+  if (year) year.textContent = String(new Date().getFullYear());
+</script>

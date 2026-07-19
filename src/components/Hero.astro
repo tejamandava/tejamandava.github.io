@@ -1,0 +1,55 @@
+---
+import { profile } from "../data/portfolio";
+
+const resumeUrl = `${import.meta.env.BASE_URL}${profile.resumePath}`;
+---
+
+<section class="hero section">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">DevOps · SRE · Cloud Platform Engineering</p>
+
+      <h1>
+        Building reliable cloud platforms that teams can
+        <span>deploy with confidence.</span>
+      </h1>
+
+      <p class="hero-description">
+        I am {profile.shortName}, a {profile.title} specializing in AWS, Azure,
+        Kubernetes, Terraform, CI/CD, observability and production reliability.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button button-primary" href="#projects">View projects</a>
+        <a class="button button-secondary" href={resumeUrl} target="_blank" rel="noreferrer">
+          View resume
+        </a>
+      </div>
+
+      <ul class="hero-meta" aria-label="Professional details">
+        <li>{profile.location}</li>
+        <li>Open to DevOps, SRE and Platform roles</li>
+      </ul>
+    </div>
+
+    <aside class="terminal-card" aria-label="Professional profile summary">
+      <div class="terminal-header">
+        <span></span><span></span><span></span><p>profile.sh</p>
+      </div>
+
+      <div class="terminal-body">
+        <p><span class="terminal-prompt">$</span> whoami</p>
+        <p class="terminal-output">Senior DevOps / SRE Engineer</p>
+
+        <p><span class="terminal-prompt">$</span> primary_stack</p>
+        <p class="terminal-output">AWS · Azure · Kubernetes · Terraform</p>
+
+        <p><span class="terminal-prompt">$</span> focus</p>
+        <p class="terminal-output">Automation · Reliability · Observability</p>
+
+        <p><span class="terminal-prompt">$</span> status</p>
+        <p class="terminal-output success">Available for new opportunities</p>
+      </div>
+    </aside>
+  </div>
+</section>

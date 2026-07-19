@@ -1,0 +1,49 @@
+---
+import { projects } from "../data/portfolio";
+---
+
+<section id="projects" class="section">
+  <div class="container">
+    <div class="section-heading-row">
+      <div>
+        <p class="section-label">Portfolio roadmap</p>
+
+        <h2 class="section-title">
+          Hands-on projects currently being developed.
+        </h2>
+      </div>
+    </div>
+
+    <div class="projects-grid">
+      {
+        projects.map((project) => (
+          <article class="project-card">
+            <div class="project-topline">
+              <span>{project.number}</span>
+              <span>{project.status}</span>
+            </div>
+
+            <h3>{project.title}</h3>
+
+            <p>{project.summary}</p>
+
+            <ul
+              class="tag-list"
+              aria-label={`${project.title} technologies`}
+            >
+              {
+                project.technologies.map((technology) => (
+                  <li>{technology}</li>
+                ))
+              }
+            </ul>
+
+            <div class="project-links">
+              <span>Repository will be added after completion.</span>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

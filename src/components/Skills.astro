@@ -1,0 +1,21 @@
+---
+import { skillGroups } from "../data/portfolio";
+---
+
+<section id="skills" class="section section-muted">
+  <div class="container">
+    <p class="section-label">Technical capabilities</p>
+    <h2 class="section-title">Tools connected to real engineering outcomes.</h2>
+
+    <div class="skills-grid">
+      {skillGroups.map((group) => (
+        <article class="skill-card">
+          <h3>{group.title}</h3>
+          <ul>
+            {group.skills.map((skill) => <li>{skill}</li>)}
+          </ul>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

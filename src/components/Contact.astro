@@ -1,0 +1,26 @@
+---
+import { profile } from "../data/portfolio";
+---
+
+<section id="contact" class="section">
+  <div class="container contact-card">
+    <div>
+      <p class="section-label">Contact</p>
+      <h2>Let’s build a reliable platform together.</h2>
+      <p>
+        I am interested in Senior DevOps, SRE, Cloud Platform and AI/LLMOps
+        infrastructure opportunities.
+      </p>
+    </div>
+
+    <div class="contact-actions">
+      <a class="button button-primary" href={`mailto:${profile.email}`}>Email me</a>
+      <a class="button button-secondary" href={profile.linkedinUrl} target="_blank" rel="noreferrer">
+        LinkedIn
+      </a>
+      <a class="button button-secondary" href={profile.githubUrl} target="_blank" rel="noreferrer">
+        GitHub
+      </a>
+    </div>
+  </div>
+</section>
